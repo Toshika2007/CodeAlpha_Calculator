@@ -1,0 +1,109 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    font-family: Arial, sans-serif;
+}
+.calc-title {
+    text-align: center;
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.calculator {
+    background: #1e1e1e;
+    padding: 24px;
+    border-radius: 16px;
+    width: 380px;              /* BIGGER WIDTH */
+    box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+}
+
+
+#display {
+    width: 100%;
+    height: 50px;          /* SHORTER HEIGHT */
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 14px;
+    padding: 10px 12px;     /* reduced padding */
+    border: none;
+    border-radius: 8px;
+    background: #f2f2f2;
+    box-sizing: border-box; /* IMPORTANT */
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+
+}
+
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    
+
+}
+
+button {
+    height: 60px;/* VERY IMPORTANT */
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: 0.2s;
+    
+}
+button {
+    height: 52px;
+    width: 100%;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: box-shadow 0.2s ease, transform 0.1s ease;
+}
+
+/* Hover → RED shadow */
+button:hover {
+    box-shadow: 0 0 12px rgba(255, 60, 60, 0.85);
+}
+
+/* Click → BLUE shadow */
+button:active {
+    box-shadow: 0 0 12px rgba(0, 150, 255, 0.9);
+    transform: scale(0.95);
+}
+
+
+
+
+button:hover {
+    background: #555;
+}
+
+.equal {
+    background: #ff9800;
+}
+
+.equal:hover {
+    background: #e68900;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.on {
+    background: #4caf50;
+}
+
+.on:hover {
+    background: #43a047;
+}
